@@ -64,8 +64,7 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 <!-- BOTTOM ARCADE GIF & PIXEL QUOTE -->
 <p>
   <img align="left" src="https://media.tenor.com/dz_3uUplPXEAAAAj/eating-arcade.gif" width="25%" alt="arcade-gif">
-  <br>
-  <img align="right" src="https://github.com/OmkarVardhanNagilla/OmkarVardhanNagilla/blob/main/quote.svg?raw=true" alt="Pixel Quote" />
+  <img align="right" src="https://github.com/OmkarVardhanNagilla/OmkarVardhanNagilla/blob/main/quote.svg?raw=true&v=2" width="72%" alt="Pixel Quote" />
 </p>
 
 <br clear="all">
