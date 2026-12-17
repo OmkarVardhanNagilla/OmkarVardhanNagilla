@@ -1,6 +1,6 @@
 <!-- PROFILE VISIT COUNTER -->
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=NagillaOmkar&abbreviated=true&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="NagillaOmkar" />
+  <img src="https://komarev.com/ghpvc/?username=OmkarVardhanNagilla&abbreviated=true&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="OmkarVardhanNagilla" />
 </p>
 
 <!-- PROFILE HEADER RHS IMAGE -->
@@ -17,7 +17,7 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 
 <p align="left">
   <a href="https://www.linkedin.com/in/n-omkar-vardhan"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:nagilla.omkarvardhan@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="mailto:omkarvardhannagilla@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 <br clear="all">
@@ -26,7 +26,7 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 <img width="100%" src="https://github.com/lassiecoder/lassiecoder/assets/17312616/0e8c9521-a567-45d9-9a71-d2d7cf5c1d88">
 
 <!-- EXPERTISE & COFFEE -->
-<img align="left" src="https://github.com/NagillaOmkar/NagillaOmkar/blob/main/coffee.gif?raw=true" width="22%" alt="coffee">
+<img align="left" src="https://github.com/OmkarVardhanNagilla/OmkarVardhanNagilla/blob/main/coffee.gif?raw=true" width="22%" alt="coffee">
 
 <div align="right">
   
@@ -52,9 +52,9 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 
 <!-- IRON MAN & STREAK -->
 <br>
-<img src="https://github.com/NagillaOmkar/NagillaOmkar/blob/main/I'm.gif?raw=true" align="right" width="15%" alt="iron-man">
+<img src="https://github.com/OmkarVardhanNagilla/OmkarVardhanNagilla/blob/main/I'm.gif?raw=true" align="right" width="15%" alt="iron-man">
 
-<p align="left"><img src="https://github-readme-streak-stats.herokuapp.com/?user=NagillaOmkar&theme=tokyonight&hide_border=true" alt="Streak Stats" /></p>
+<p align="left"><img src="https://github-readme-streak-stats.herokuapp.com/?user=OmkarVardhanNagilla&theme=tokyonight&hide_border=true" alt="Streak Stats" /></p>
 
 <br clear="all">
 
@@ -65,7 +65,7 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 <p>
   <img align="left" src="https://media.tenor.com/dz_3uUplPXEAAAAj/eating-arcade.gif" width="25%" alt="arcade-gif">
   <br>
-  <img align="right" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=11&pause=1000&color=00E6EB&width=550&height=180&vCenter=true&center=true&lines=Programmer:+A+machine+that+turns+coffee+into+code" alt="Pixel Quote" />
+  <img align="right" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=11&pause=1000&color=00E6EB&width=550&height=180&vCenter=true¢er=true&lines=Programmer:+A+machine+that+turns+coffee+into+code" alt="Pixel Quote" />
 </p>
 
 <br clear="all">
@@ -81,7 +81,7 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 <h4>Let's connect and collaborate!</h4>
 <p>
   <a href="https://www.linkedin.com/in/n-omkar-vardhan"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:nagilla.omkarvardhan@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="mailto:omkarvardhannagilla@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 </div>
