@@ -12,7 +12,7 @@ Hello World! 👋
 **Hi, I'm Omkar Vardhan!** 
 I'm a passionate developer constantly learning and leveling up my skills in software development. 🚀
 
-💻 Currently, I'm focusing on strengthening my Data Structures and Algorithms (DSA) logic using **Java**, while diving into full-stack web development.
+💻 Currently, I'm focusing on strengthening my Data Structures and Algorithms (DSA) logic using **C++**, while diving into full-stack web development.
 🌟 I am also actively exploring the exciting world of **Generative AI** and **RAG** (Retrieval-Augmented Generation) to stay ahead of the curve and build smart, modern applications.
 
 <p align="left">
@@ -31,7 +31,7 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 <div align="right">
   
 <h3>My Core Expertise:</h3>
-<a href="https://www.java.com/"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"></a>
+<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"></a>
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a>
@@ -65,7 +65,7 @@ I'm a passionate developer constantly learning and leveling up my skills in soft
 <p>
   <img align="left" src="https://media.tenor.com/dz_3uUplPXEAAAAj/eating-arcade.gif" width="25%" alt="arcade-gif">
   <br>
-  <img align="right" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=11&pause=1000&color=00E6EB&width=550&height=180&vCenter=true¢er=true&lines=Programmer:+A+machine+that+turns+coffee+into+code" alt="Pixel Quote" />
+  <img align="right" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=11&duration=5000&pause=1000&color=00E6EB¢er=true&vCenter=true&repeat=true&width=550&height=180&lines=Programmer%3A+A+machine+that+turns+coffee+into+code" alt="Pixel Quote" />
 </p>
 
 <br clear="all">
