@@ -1,1 +1,11 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 180" width="550" height="180">
+  <title>Programmer: A machine that turns coffee into code</title>
+  <defs>
+    <clipPath id="typing">
+      <rect x="45" y="0" height="180" width="0">
+        <animate attributeName="width" values="0;460;460;0" keyTimes="0;0.55;0.75;1" dur="6s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="275" y="90" fill="#00E6EB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, &#39;Courier New&#39;, monospace" font-size="14" font-weight="700" text-anchor="middle" dominant-baseline="middle" clip-path="url(#typing)">Programmer: A machine that turns coffee into code</text>
+</svg>
